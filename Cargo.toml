@@ -1,0 +1,16 @@
+[package]
+name = "icm42688p"
+version = "0.1.0"
+edition = "2021"
+
+description = "An SPI embedded-hal driver for ICM-42688-P."
+license = "MIT OR Apache-2.0"
+categories = ["embedded", "hardware-support", "no-std"]
+keywords = ["icm42688"]
+readme = "README.md"
+repository = "https://github.com/ShenMian/icm42688p-rs"
+exclude = ["docs/*"]
+
+[dependencies]
+bitflags = "2.13"
+embedded-hal = "1.0"
